@@ -1,7 +1,7 @@
 name = "test-compiler"
 summary = "Find missing assertions and order dependencies in Java and Kotlin tests"
 install = """
-git clone https://github.com/P4suta/test-compiler.git
+git clone https://github.com/34dipity/test-compiler.git
 cd test-compiler
 mise install
 mise exec -- sh ./gradlew :cli:installDist
@@ -15,4 +15,4 @@ license = "MIT OR Apache-2.0"
 
 [[consent]]
 contributor = "Yasunobu"
-evidence = "https://github.com/P4suta/test-compiler/commit/7d37bfc69a24412e4dbd3a9fbe4b094d9664739d"
+evidence = "https://github.com/34dipity/test-compiler/commit/7d37bfc69a24412e4dbd3a9fbe4b094d9664739d"

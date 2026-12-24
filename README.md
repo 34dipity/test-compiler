@@ -5,7 +5,7 @@ Find missing assertions and order dependencies in Java and Kotlin tests.
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/test-compiler.git
+git clone https://github.com/34dipity/test-compiler.git
 cd test-compiler
 mise install
 mise exec -- sh ./gradlew :cli:installDist

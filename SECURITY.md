@@ -1,6 +1,6 @@
 # Security policy
 
-Report security issues privately through GitHub Security Advisories for `p4suta/test-compiler`.
+Report security issues privately through GitHub Security Advisories for `34dipity/test-compiler`.
 
 `test-compiler` performs no telemetry or tool-initiated network communication. Target tests may access external resources; observed network/native access disables result caching but does not sandbox the target process. Run only trusted builds and tests.
 
