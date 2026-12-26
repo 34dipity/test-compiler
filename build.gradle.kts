@@ -53,12 +53,12 @@ subprojects {
                             pom {
                                 name = "test-compiler ${project.name}"
                                 description = "Deterministic counterfactual diagnostics for Gradle JVM test suites"
-                                url = "https://github.com/p4suta/test-compiler"
+                                url = "https://github.com/34dipity/test-compiler"
                                 licenses {
                                     license { name = "MIT"; url = "https://opensource.org/license/mit" }
                                     license { name = "Apache-2.0"; url = "https://www.apache.org/licenses/LICENSE-2.0" }
                                 }
-                                scm { url = "https://github.com/p4suta/test-compiler" }
+                                scm { url = "https://github.com/34dipity/test-compiler" }
                                 developers { developer { id = "p4suta"; name = "p4suta" } }
                             }
                         }
