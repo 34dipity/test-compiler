@@ -48,3 +48,18 @@ gradle.projectsEvaluated {
         pom = ET.parse(ROOT / "engine/build/publications/mavenJava/pom-default.xml")
         urls = [pom.findtext("{*}url"), pom.findtext("{*}scm/{*}url"), *plugin]
         self.assertEqual(urls, [REPOSITORY] * 4)
+
+    def test_diagnostic_metadata(self) -> None:
+        try:
+            gradle(
+                ":gradle-plugin:test",
+                "--tests",
+                "*MixedFixtureFunctionalTest.mixed fixture*",
+            )
+        except subprocess.CalledProcessError:
+            results = ROOT / "gradle-plugin/build/test-results/test"
+            for report in results.glob("TEST-*.MixedFixtureFunctionalTest.xml"):
+                failure = ET.parse(report).find("testcase/failure")
+                if failure is not None and REPOSITORY in failure.get("message", ""):
+                    self.fail(failure.get("message"))
+            raise

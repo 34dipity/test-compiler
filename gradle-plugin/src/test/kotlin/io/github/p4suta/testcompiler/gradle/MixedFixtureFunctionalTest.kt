@@ -124,6 +124,8 @@ class MixedFixtureFunctionalTest {
         val behavior = tree.path("findings").first { it.path("kind").asText() == "BEHAVIOR_GAP" }
         assertThat(behavior.path("witness").path("arguments").first().path("value").asText()).isEqualTo("0")
         assertThat(sarif.readText()).contains(behavior.path("id").asText())
+        val driver = ObjectMapper().readTree(sarif.toFile()).at("/runs/0/tool/driver")
+        assertThat(driver.path("informationUri").asText()).isEqualTo("https://github.com/34dipity/test-compiler")
 
         val findingId = behavior.path("id").asText()
         GradleRunner.create()
