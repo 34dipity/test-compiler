@@ -6,7 +6,7 @@ import org.gradle.api.publish.maven.MavenPublication
 import org.gradle.plugins.signing.SigningExtension
 
 plugins {
-    kotlin("jvm") version "2.4.21" apply false
+    kotlin("jvm") version "2.5.0" apply false
     id("org.jetbrains.intellij.platform") version "2.20.1" apply false
     id("com.gradle.plugin-publish") version "2.2.1" apply false
 }
