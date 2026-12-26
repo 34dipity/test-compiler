@@ -30,7 +30,7 @@ private object SarifProjection {
                     "driver" to mapOf(
                         "name" to "test-compiler",
                         "version" to report.toolVersion,
-                        "informationUri" to "https://github.com/p4suta/test-compiler",
+                        "informationUri" to "https://github.com/34dipity/test-compiler",
                         "rules" to report.findings.map { finding ->
                             mapOf(
                                 "id" to finding.kind.name.lowercase().replace('_', '-'),

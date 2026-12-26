@@ -27,8 +27,8 @@ gradlePlugin {
             implementationClass = "io.github.p4suta.testcompiler.gradle.TestCompilerPlugin"
             displayName = "test-compiler"
             description = "Deterministic counterfactual diagnostics for JVM test suites"
-            website = "https://github.com/p4suta/test-compiler"
-            vcsUrl = "https://github.com/p4suta/test-compiler"
+            website = "https://github.com/34dipity/test-compiler"
+            vcsUrl = "https://github.com/34dipity/test-compiler"
             tags = listOf("testing", "mutation-testing", "jvm", "counterfactual")
         }
     }
